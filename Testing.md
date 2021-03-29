@@ -7,7 +7,7 @@ const command = require('./command')
 
 describe('/commandname', () => {
   describe('regex', () => {
-    /* Jest requires an array of arrays (also called a table) to be passed in so we may test each string with the same case */
+    /* Jest requires an array of arrays (also called a table) to be passed in so we may test each string with the same case
     For more information: https://jestjs.io/docs/en/api#testeachtablename-fn-timeout */
     it.each([
       ['/string'],
