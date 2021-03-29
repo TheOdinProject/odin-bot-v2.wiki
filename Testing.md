@@ -51,7 +51,7 @@ describe('/commandname', () => {
     })
   })
   
-  // This generates a snapshot test - read more here: https://jestjs.io/docs/snapshot-testing#:~:text=Snapshot%20tests%20are%20a%20very,file%20stored%20alongside%20the%20test.
+  // This generates a snapshot test - read more [here](https://jestjs.io/docs/snapshot-testing#:~:text=Snapshot%20tests%20are%20a%20very,file%20stored%20alongside%20the%20test)
   describe('callback', () => {
     it('returns correct output', () => {
       expect(command.cb()).toMatchSnapshot()
