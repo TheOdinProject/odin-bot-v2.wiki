@@ -6,10 +6,10 @@ Welcome to the odin-bot-v2 wiki! This bot is used in our Discord server and serv
 # FAQ
 
 * How do I add a new command? 
-Check out our [Commands Guide](https://github.com/TheOdinProject/odin-bot-v2/wiki/Commands). Keep in mind, adding a new command should be discussed either in the server, in the #contributions-bugs-suggestions channel, or via an [Issue](https://github.com/TheOdinProject/odin-bot-v2/issues/new). 
+> Check out our [Commands Guide](https://github.com/TheOdinProject/odin-bot-v2/wiki/Commands). Keep in mind, adding a new command should be discussed either in the server, in the #contributions-bugs-suggestions channel, or via an [Issue](https://github.com/TheOdinProject/odin-bot-v2/issues/new). 
 
 * Do I need to test all new commands to contribute? 
-Yes, you do need to test commands to contribute to the bot. We want to make sure everything is working as it should.
+> Yes, you do need to test commands to contribute to the bot. We want to make sure everything is working as it should.
 
 * How do I merge my changes into your repository? 
-[Creating a Pull Request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
+> [Creating a Pull Request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
