@@ -21,5 +21,7 @@ module.exports = command
 
 The argument that is passed into the command's callback function is an object provided by Discord that exposes data about the message that triggered the command's regex. For example, the `content` is simply the full text of the Discord message. `author` refers to the user object that represents the author of the message. Additionally, you can get the username of the author with `author.username`. Other properties of note include `.mentions`, `.channel`, and `.reactions`. A full list can be found [here](https://discord.js.org/#/docs/main/stable/class/Message.
 
-The full documentation for Discord.JS can be found [here](https://discord.js.org/#/docs/main/stable/general/welcome). **PLEASE NOTE:** We are currently using v11 of Discord.JS. Please ensure you are reading the correct documentation.
+The full documentation for Discord.JS can be found [here](https://discord.js.org/#/docs/main/stable/general/welcome). 
+
+**PLEASE NOTE:** We are currently using v11 of Discord.JS. Please ensure you are reading the correct documentation.
 
