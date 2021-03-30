@@ -1,6 +1,6 @@
 Welcome to the odin-bot-v2 wiki! This bot is used in our Discord server and serves as a way to help users quickly access information, award one another points, and get engaged with the community and open-source contributions. Please read the sidebar for important guides and links. We abide by a [Code of Conduct.](https://github.com/TheOdinProject/theodinproject/blob/master/doc/code_of_conduct.md)
 
-# [Getting Started](https://github.com/TheOdinProject/odin-bot-v2/wiki/Getting-Started)
+[Getting Started](https://github.com/TheOdinProject/odin-bot-v2/wiki/Getting-Started)
 
 # FAQ
 
