@@ -12,3 +12,6 @@ Yes, you do need to test commands to contribute to the bot. We want to make sure
 
 ## How do I merge my changes into your repository? 
 [Creating a Pull Request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)
+
+## I changed the output of a command and now the snapshot tests fail, what do I do?
+You can run `npm test <file>.js -- -u` to update the snapshot test for your command. Please verify that the output matches your expected output. 
