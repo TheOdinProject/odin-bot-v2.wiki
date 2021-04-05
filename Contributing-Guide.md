@@ -5,7 +5,7 @@
    * Read [this guide](https://github.com/TheOdinProject/odin-bot-v2/wiki/Setting-Up-The-Bot) for instructions
 
 3. Before you start working on your issue create a branch with the following naming conventions:
-If its a new command
+If it's a new command
   ```
   $ git checkout -b feature/new-command-name`
   ```
@@ -15,7 +15,7 @@ If its a new command
   $ git checkout -b command-name/new-addition-name`
   ```
 
-  If its a typo, grammar, or functionality fix
+  If it's a typo, grammar, or functionality fix
   ```
   $ git checkout -b fix/what-you-fixed`
   ```
