@@ -1,5 +1,4 @@
-1. [Find an issue](https://github.com/TheOdinProject/odin-bot-v2/issues) that you would like to to work on. Please be mindful if others have been assigned to the issue already, and don't start working on an issue without being assigned to it. 
-
+1. [Find an issue](https://github.com/TheOdinProject/odin-bot-v2/issues) that you would like to to work on. Please comment on the issue and wait to be assigned before working on it.
 
 2. Clone the bot and set it up 
    * Read [this guide](https://github.com/TheOdinProject/odin-bot-v2/wiki/Setting-Up-The-Bot) for instructions
