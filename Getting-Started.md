@@ -1,19 +1,60 @@
 ## Initial Setup
 
-First, fork this repository, then `git clone` the repository. Then, `cd` into the folder and run `npm install` to install all dependencies. Once the repository has been cloned and the dependencies have been installed, you will need to create a `.env` file using `touch .env` or your editor's filesystem, and update it with your own Discord API key. A sample of this file can be found at `.env.sample`, including formatting for your key that will be used when you run the bot. You may skip to the [**Commands**](https://github.com/TheOdinProject/odin-bot-v2/blob/master/README.md#commands) section if you do not want to run your own instance of the Odin-Bot.
+1. Fork this repository and use the `git clone` command in your terminal to clone it to your machine
+2. `cd` into the cloned repository and run `npm install` to install the dependencies
+3. create a new `.env` file in the repository with the command `touch .env`
 
+You will need to enter a few things in the `.env` file. You can find an example file called `.env.sample` of which you can copy the entire contents into your newly generated `.env` file.
+At a minimum you should replace the `xxxxx`'s for the below key and ID's and we'll explain how to retrieve those in the next sections. 
 
-### Getting Your Discord API Key
+- `DISCORD_API_KEY` 
+- `DISCORD_CLIENT_ID`
+- `DISCORD_GUILD_ID` 
 
-1. To get your key, you will need to go to https://discord.com/developers/applications
-2. Create a new application by clicking on the "New Application" button on the top right corner of the screen. 
-3. Give your application a name. Try to make the name unique, as your bot will share this name by default. The name may be changed after the bot is created, but if Discord has too many users with the same name as your application, it will not allow you to create a bot until you use a more unique application name.
-4. After creating the application, you will then need to add a bot by clicking the "Bot" tab on the left-hand sidebar, and pressing "Add Bot". You may change the bot's default username that will be displayed in your server at this point.
-5. Click the "Copy" button to copy your bot's token, then paste it into the `.env` file as the value for `DISCORD_API_KEY`. 
-**Note: This is sensitive information, ensure the `.env` file is listed in your .gitignore and NEVER push this key to Github!**
-6. Return to the Applications page and click on your bot, then navigate to the OAuth2 tab.
-7. Under Scopes, check off "bot".
-8. Under the Bot Permissions you may give your new instance of Odin-Bot as many or as few permissions as you'd like. At minimum, it should have permission to send messages, manage messages, embed links, and view channels.
-9. Paste the resulting URL into your browser and then invite the bot to your server of choice!
+Leaving the other items as they are with their `xxxxx`'s will not cause issues.
 
-Once Odin-Bot has been added to your server, go back to the terminal, run `npm start` and try a command! Odin Bot should now be live! 
+## Getting Your Discord API Key
+
+1. Go to https://discord.com/developers/applications
+2. Click on `New Application`
+3. Give the bot a name and click `Create`. Try to make it unique since Discord may not allow a name if it has too many users with that same name
+
+You'll now be taken to the bot's "General Information" page. When visiting the Developer Portal at a later time, you can reach the bot options through `Applications` and selecting your bot.
+
+4. In the bot's menu, select `Bot`
+5. Click on `Reset Token` and copy the output. You may need to enter your 2FA code at this point
+6. Paste the copied token after `DISCORD_API_KEY=` in your `.env` file
+
+## Getting the Discord Client ID
+
+1. In the Discord Developer Portal with your bot selected, Navigate to menu item `OAuth2` 
+2. Copy the `Client ID` as shown
+3. Paste the copied ID after `DISCORD_CLIENT_ID=` in your `.env` file
+
+## Getting the Discord Guild ID
+
+1. Open Discord
+2. Right-click your server to which you will later invite the bot
+3. Click `Copy Server ID`. Note that Developer mode has to be turned on for this in Discord `Advanced` profile settings
+4. Paste the copied ID after `DISCORD_GUILD_ID=` in your `.env` file
+
+## Adjust the Bot Settings
+
+1. In the Discord Developer Portal with your bot selected, Navigate to menu item `Bot`
+2. In the section `Privileged Gateway Intents` turn on `Server Members Intent` and `Message Content Intent` and save these settings
+3. Click on the `OAuth2` menu item and then on `URL Generator` 
+4. In the `Scopes` section, select `bot`
+5. In the `Bot Permissions` select at least 
+    - `Read Messages/View Channels`
+    - `Send Messages`
+    - `Manage Messages`
+    - `Embed Links`
+6. Copy the generated URL for use in the next section
+
+## Invite the Bot to Your Server and Run it Locally
+
+1. Open the previously generated URL in your browser
+2. Select your personal server in the dropdown and click `Continue` for the bot to be added and to show up in your member list
+3. In your terminal, navigate to the cloned repository and run `npm start`
+
+At this point your cloned version of Odin Bot should come online and its commands should work!
