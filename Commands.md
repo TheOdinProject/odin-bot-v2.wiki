@@ -19,7 +19,7 @@ registerBotCommand(command.regex, command.cb);
 module.exports = command
 ```
 
-The argument that is passed into the command's callback function is an object provided by Discord that exposes data about the message that triggered the command's regex. For example, the `content` is simply the full text of the Discord message. `author` refers to the user object that represents the author of the message. Additionally, you can get the username of the author with `author.username`. Other properties of note include `.mentions`, `.channel`, and `.reactions`. A full list can be found [here](https://discord.js.org/#/docs/main/stable/class/Message.
+The argument that is passed into the command's callback function is an object provided by Discord that exposes data about the message that triggered the command's regex. For example, the `content` is simply the full text of the Discord message. `author` refers to the user object that represents the author of the message. Additionally, you can get the username of the author with `author.username`. Other properties of note include `.mentions`, `.channel`, and `.reactions`. A full list can be found [here](https://old.discordjs.dev/#/docs/discord.js/14.11.0/class/Message).
 
 The full documentation for Discord.JS can be found [here](https://discord.js.org/#/docs/main/stable/general/welcome). 
 
