@@ -1,7 +1,7 @@
 1. [Find an issue](https://github.com/TheOdinProject/odin-bot-v2/issues) that you would like to to work on. Please comment on the issue and wait to be assigned before working on it.
 
 2. Clone the bot and set it up 
-   * Read [this guide](https://github.com/TheOdinProject/odin-bot-v2/wiki/Setting-Up-The-Bot) for instructions
+   * Read [this guide about getting started](https://github.com/TheOdinProject/odin-bot-v2/wiki/Getting-Started) for instructions
 
 3. Before you start working on your issue create a branch with the following naming conventions:
 If it's a new command
