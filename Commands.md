@@ -1,27 +1,27 @@
 # Registering Commands
 
-All of the bot's commands are found in the `botCommands` folder.  The code that listens to and runs the various commands can be found in `botEngine.js`.  The botEngine scans the entire botCommands directory and loads all .js files, so to create a new command all you have to do is either include it in one of the existing files, or create a new file with your command.  New commands should be exported for use in our test files. Commands should be added with the `registerBotCommand()` function like so:
+Almost all of our commands and any new commands made should be slash commands. These slash commands can be found in the [`new-era-commands/slash`](https://github.com/TheOdinProject/odin-bot-v2/tree/main/new-era-commands/slash) directory. We do have a small number of legacy non-slash commands in the `botCommands` directory, but going forward, slash commands are desired.
+
+The basic template for a slash commands is as follows. You can learn more about [how to create slash commands](https://discordjs.guide/creating-your-bot/slash-commands.html#individual-command-files) in the discord.js guides. If you want a command to reply with an embed, you can create embeds using the [EmbedBuilder](https://discordjs.guide/popular-topics/embeds.html#embeds).
 
 ```javascript
-const { registerBotCommand } = require("../botEngine.js");
+const { SlashCommandBuilder } = require('discord.js');
 
-const command = {
-  regex: /regex/,
-  cb : ({content, author}) => {
-  // this function should return either a string, a Discord.js message constructor (such as a Rich Embed) or a promise that resolves a string.
-  // the string that returns is what the bot will say
-  return "Hi, I'm a bot lol";
-  } 
-}
+module.exports = {
+  data: new SlashCommandBuilder()
+    .setName() // pass in the name of the command
+    .setDescription(), // pass in the description that will show
+    // additional command options can be set here
+  execute: async (interaction) => {
+    // additional interaction logic goes here
 
-registerBotCommand(command.regex, command.cb);
-
-module.exports = command
+    await interaction.reply(); // pass in the details of the bot reply
+  },
+};
 ```
 
-The argument that is passed into the command's callback function is an object provided by Discord that exposes data about the message that triggered the command's regex. For example, the `content` is simply the full text of the Discord message. `author` refers to the user object that represents the author of the message. Additionally, you can get the username of the author with `author.username`. Other properties of note include `.mentions`, `.channel`, and `.reactions`. A full list can be found [here](https://old.discordjs.dev/#/docs/discord.js/14.11.0/class/Message).
+Slash commands are automatically updated and deployed when the bot initialises, as `index.js` automatically runs our deploy script from `bin/deploy-commands.js`. Therefore, you do not need to manually deploy after creating or updating any slash commands. You just need to start or restart the bot.
 
-The full documentation for Discord.JS can be found [here](https://discord.js.org/#/docs/main/stable/general/welcome). 
+More information about the discord.js API, such as the [interaction parameter](https://discord.js.org/docs/packages/discord.js/main/ChatInputCommandInteraction:Class), can be found in the [discord.js documentation](https://discord.js.org/docs/packages/discord.js/main).
 
-**PLEASE NOTE:** We are currently using v11 of Discord.JS. Please ensure you are reading the correct documentation.
-
+Currently, we are using discord.js v14.
