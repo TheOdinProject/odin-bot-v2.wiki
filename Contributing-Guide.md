@@ -22,7 +22,19 @@
    git checkout -b fix/what-you-fixed
    ```
 
-1. When you have finished and are ready to submit a pull request:
+1. When you have finished, lint and format your file(s) with the following commands:
+
+   ```bash
+   npm run eslint
+   ```
+
+   Then once any errors have been resolved, format with:
+
+   ```bash
+   npm run format -- <path to file>
+   ```
+
+1. When lint checks are successful, you have formatted your file(s) and are ready to submit a pull request:
 
    Push your branch to your fork:
 
