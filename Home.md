@@ -5,7 +5,7 @@ Welcome to the odin-bot-v2 wiki! This bot is used in our Discord server and serv
 # FAQ
 
 ## How do I add a new command? 
-Check out our [Commands Guide](https://github.com/TheOdinProject/odin-bot-v2/wiki/Commands). Keep in mind, adding a new command should be discussed either in the server, in the #contributions-bugs-suggestions channel, or via an [Issue](https://github.com/TheOdinProject/odin-bot-v2/issues/new). 
+Check out our [Commands Guide](https://github.com/TheOdinProject/odin-bot-v2/wiki/Commands). Keep in mind, adding a new command should be discussed either in the server, in the #discord-suggestions channel, or via an [Issue](https://github.com/TheOdinProject/odin-bot-v2/issues/new). 
 
 ## Do I need to test all new commands to contribute? 
 Since most new commands now will be slash commands, we no longer require tests for all of them as things like discord.js' `SlashCommandBuilder` and `EmbedBuilder` have already been tested in their library. If a new slash command requires additional custom logic such as a custom service, that service will need tests.
