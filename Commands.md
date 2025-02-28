@@ -1,6 +1,6 @@
 # Registering Commands
 
-Almost all of our commands and any new commands made should be slash commands. These slash commands can be found in the [`new-era-commands/slash`](https://github.com/TheOdinProject/odin-bot-v2/tree/main/new-era-commands/slash) directory. We do have a small number of legacy non-slash commands in the `botCommands` directory, but going forward, slash commands are desired.
+Almost all of our commands and any new commands made should be slash commands. These slash commands can be found in the [`bot-commands/slash`](https://github.com/TheOdinProject/odin-bot-v2/tree/main/bot-commands/slash) directory. We do have a small number of legacy non-slash commands in the [`bot-commands/slash-with-inline`](https://github.com/TheOdinProject/odin-bot-v2/tree/main/bot-commands/slash-with-inline) directory. Going forward, slash commands are desired.
 
 The basic template for a slash commands is as follows. You can learn more about [how to create slash commands](https://discordjs.guide/creating-your-bot/slash-commands.html#individual-command-files) in the discord.js guides. If you want a command to reply with an embed, you can create embeds using the [EmbedBuilder](https://discordjs.guide/popular-topics/embeds.html#embeds).
 
