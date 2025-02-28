@@ -62,6 +62,7 @@ If you already have Redis installed, you can skip this section.
 
 1. Open the previously generated URL in your browser
 1. Select your personal server in the dropdown and click `Continue` for the bot to be added and to show up in your member list
-1. In your terminal, navigate to the cloned repository and run `npm start`
+1. In your terminal, navigate to the cloned repository and run `npm start`. Note: If you are actively developing a command, feel free to run `npm run dev` and `nodemon` will listen for changes and restart the bot for you.
+
 
 At this point your cloned version of Odin Bot should come online and its commands should work!
