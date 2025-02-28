@@ -1,4 +1,4 @@
-Slash commands do not need individual testing unless they contain code that extends or alters the functionality of the `Discord.js` library, or is outside of the standard implementations. Everything else will need tested with a variety of test cases. 
+Slash commands do not need individual testing unless they contain code that extends or alters the functionality of the `Discord.js` library, or is outside of the standard implementations. Everything else will need tested with a variety of test cases. If you are unsure of what needs tested, just ask.
 
 Below is an example of what testing we would need for a non-slash command (AKA 'Legacy' or "! commands"): 
 
