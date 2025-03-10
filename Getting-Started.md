@@ -5,13 +5,13 @@
 1. create a new `.env` file in the repository with the command `touch .env`
 
 You will need to enter a few things in the `.env` file. You can find an example file called `.env.sample` of which you can copy the entire contents into your newly generated `.env` file.
-At a minimum you should replace the `xxxxx`'s for the below key and ID's and we'll explain how to retrieve those in the next sections. 
+At a minimum, you must provide tokens for the items below. We'll explain how to retrieve those in the next sections. 
 
 - `DISCORD_API_KEY` 
 - `DISCORD_CLIENT_ID`
 - `DISCORD_GUILD_ID` 
 
-Leaving the other items as they are with their `xxxxx`'s will not cause issues.
+Leaving the other items as they are with their `xxxxx`'s or `''` will not cause issues.
 
 ## Install Redis
 
@@ -19,6 +19,7 @@ If you already have Redis installed, you can skip this section.
 
 1. Go to https://redis.io/docs/latest/operate/oss_and_stack/install/install-redis/
 1. Follow the installation instructions for your OS to install Redis.
+1. Be sure to start the Redis service before starting Odin-Bot locally.
 
 ## Getting Your Discord API Key
 
@@ -30,20 +31,20 @@ If you already have Redis installed, you can skip this section.
 
 1. In the bot's menu, select `Bot`
 1. Click on `Reset Token` and copy the output. You may need to enter your 2FA code at this point
-1. Paste the copied token after `DISCORD_API_KEY=` in your `.env` file
+1. Paste the copied token after `DISCORD_API_KEY=` in your `.env` file inside of the quotes
 
 ## Getting the Discord Client ID
 
 1. In the Discord Developer Portal with your bot selected, Navigate to menu item `OAuth2` 
 1. Copy the `Client ID` as shown
-1. Paste the copied ID after `DISCORD_CLIENT_ID=` in your `.env` file
+1. Paste the copied ID after `DISCORD_CLIENT_ID=` in your `.env` file inside of the quotes
 
 ## Getting the Discord Guild ID
 
 1. Open Discord
 1. Right-click your server to which you will later invite the bot
 1. Click `Copy Server ID`. Note that Developer mode has to be turned on for this in Discord `Advanced` profile settings
-1. Paste the copied ID after `DISCORD_GUILD_ID=` in your `.env` file
+1. Paste the copied ID after `DISCORD_GUILD_ID=` in your `.env` file inside of the quotes
 
 ## Adjust the Bot Settings
 
