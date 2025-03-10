@@ -52,7 +52,8 @@ If you already have Redis installed, you can skip this section.
 1. Click on the `OAuth2` menu item and then on `URL Generator` 
 1. In the `Scopes` section, select `bot`
 1. In the `Bot Permissions` select at least 
-    - `Read Messages/View Channels`
+    - `Read Message History`
+    - `View Channels`
     - `Send Messages`
     - `Manage Messages`
     - `Embed Links`
