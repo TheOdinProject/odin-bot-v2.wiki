@@ -56,16 +56,9 @@ describe('/commandname', () => {
   })
   
   // This generates a snapshot test - https://jestjs.io/docs/snapshot-testing#:~:text=Snapshot%20tests%20are%20a%20very,file%20stored%20alongside%20the%20test
-
   describe('callback', () => {
     it('returns correct output', () => {
       expect(command.cb()).toMatchSnapshot()
-      // If your command behaves differently based on mentions being passed in, import generateMentions from mockData.js and pass it in as an argument with your desired number of mentions
-     // NOTE: This "it" block MUST use an async callback for these snapshots to be generated properly
-      expect(await command.cb(generateMentions(0))).toMatchSnapshot();
-      expect(await command.cb(generateMentions(1))).toMatchSnapshot();
-      expect(await command.cb(generateMentions(2))).toMatchSnapshot();
-      expect(await command.cb(generateMentions(3))).toMatchSnapshot();
   })
 })
 
