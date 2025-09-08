@@ -59,6 +59,7 @@ describe('/commandname', () => {
   describe('callback', () => {
     it('returns correct output', () => {
       expect(command.cb()).toMatchSnapshot()
+    })
   })
 })
 
