@@ -67,6 +67,7 @@ describe('/commandname', () => {
 
 Once you have filled out your test suite, make sure you have saved `<command>.js`, then run `npm test <command>.test.js` to ensure all tests for your command pass and a snapshot is generated in the `__snapshots__` directory. If your command produces a different output based on number of mentions, or other variable factors in a message, such as the user calling the command, server roles, etc, you must create snapshots for each of these scenarios. Once you have confirmed that your snapshot file matches the correct output, you may submit a pull request for review. Your tests **must** pass in order for your pull request to be merged. 
 
-NOTE: If your changes alters the output of a command, you can run `npm test -- -u` to update the corresponding snapshot. You must verify that your snapshots match the expected output.
+> [!IMPORTANT]
+> If your changes alter the output of a command, you need to run `npm test -- -u` to update the corresponding snapshot. You must still verify that your snapshots contain the intended output.
 
 Tests for other purposes, such as custom services, do not need to follow a particular test structure.
