@@ -16,7 +16,7 @@ You will need to enter a few things in your new `.env` file. At a minimum, you m
 - `DATABASE_URL`
 - `TEST_DATABASE_URL`
 
-Leaving the other items as they are with their `xxxxx`'s or `''` will not cause issues for now.
+Leaving the other items as they are with their `''` will not cause issues for now. You can fill these IDs in as you need them using the IDs for the channels/roles you make in your test server.
 
 ## Set up PostgreSQL
 
