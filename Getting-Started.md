@@ -1,5 +1,6 @@
 ## Initial Setup
 
+1. You will need Node.js installed. If necessary, follow our [Installing Node.js lesson](https://www.theodinproject.com/lessons/foundations-installing-node-js) to install the latest LTS version.
 1. Fork this repository and use the `git clone` command in your terminal to clone it to your machine.
 1. `cd` into the cloned repository and run `npm install` to install the dependencies.
 1. Create a new `.env` file in the repository by copying the `.env.sample` file. To do this, run:
@@ -8,7 +9,7 @@
    cp .env.sample .env
    ```
 
-You will need to enter a few things in your new `.env` file. At a minimum, you must provide tokens for the items below. We'll explain how to retrieve those in the next sections:
+You will need to enter a few things in your new `.env` file. At a minimum, you must provide values for the environment variables below (we'll explain how to retrieve those in the next sections):
 
 - `DISCORD_API_KEY` 
 - `DISCORD_CLIENT_ID`
@@ -56,15 +57,17 @@ If you already have Redis installed, you can skip this section.
 
 ## Getting the Discord Client ID
 
-1. In the Discord Developer Portal with your bot selected, Navigate to menu item `OAuth2`.
+1. In the Discord developer portal with your bot selected, navigate to menu item `OAuth2`.
 1. Copy the `Client ID` as shown.
 1. Paste the copied ID after `DISCORD_CLIENT_ID=` in your `.env` file inside of the quotes.
 
 ## Getting the Discord Guild ID
 
+Colloquially, people call them servers but within the discord.js API, they're known as guilds.
+
 1. Open Discord.
 1. Right-click your server to which you will later invite the bot.
-1. Click `Copy Server ID`. Note that Developer mode has to be turned on for this in Discord `Advanced` profile settings.
+1. Click `Copy Server ID`. If you cannot see this option, go to your Discord user settings and enable "Developer Mode".
 1. Paste the copied ID after `DISCORD_GUILD_ID=` in your `.env` file inside of the quotes.
 
 ## Adjust the Bot Settings
@@ -85,7 +88,6 @@ If you already have Redis installed, you can skip this section.
 
 1. Open the previously generated URL in your browser.
 1. Select your personal server in the dropdown and click `Continue` for the bot to be added and to show up in your member list.
-1. In your terminal, navigate to the cloned repository and run `npm start`. Note: If you are actively developing a command, feel free to run `npm run dev` and `nodemon` will listen for changes and restart the bot for you.
-
+1. In your terminal, navigate to the cloned repository and run `npm run start` to start the bot (or `npm run dev` to allow `nodemon` to auto-restart on changes).
 
 At this point, your cloned version of Odin Bot should come online and its commands should work!
